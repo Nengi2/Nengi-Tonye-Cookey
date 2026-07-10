@@ -17,7 +17,7 @@ I am a cyber security student at NIIT portharcourt, passionate about offensive a
   | --------| ------------| -----------|
   | penetration testing |     | Coming soon|
   | Log Analysis|          | https://github.com/Nengi2/log-analaysis|
-  | Malware Analysis|     | Coming soon|
+  | Malware Analysis|     | https://github.com/Nengi2/malware-analysis|
   | Digital forensic|     | Coming soon|
   | OSINT Investigation|   | https://github.com/Nengi2/osint|
   | Threat hunting|       | Coming soon|
