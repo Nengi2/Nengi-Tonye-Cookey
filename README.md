@@ -22,7 +22,7 @@ I am a cyber security student at NIIT portharcourt, passionate about offensive a
   | OSINT Investigation|   | https://github.com/Nengi2/osint|
   | Threat hunting|       | Coming soon|
   | Social Engineering|    | Coming soon|
-  | Vulnerability Assessment|  | Coming soon|
+  | Vulnerability Assessment|  | https://github.com/Nengi2/vulnerability-assessment|
   | SOC Analysis|      | Coming soon|
 
   ## Skills
